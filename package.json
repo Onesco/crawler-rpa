@@ -31,7 +31,7 @@
     "@pdf-lib/fontkit": "^1.1.1",
     "@vitalets/google-translate-api": "^9.2.0",
     "commader": "^1.0.0",
-    "jsdom": "^24.0.0",
+    "jsdom": "^24.1.3",
     "pdf-lib": "^1.17.1",
     "pdf-parse": "^1.1.1"
   }
